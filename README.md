@@ -1,0 +1,1 @@
+**Nuvini (Nasdaq: NVNI)** is the leading serial acquirer of B2B SaaS companies in Latin America. Headquartered in São Paulo, Brazil, Nuvini focuses on acquiring profitable SaaS businesses with recurring revenue, positive cash flow, and high growth potential, building long-term partnerships with existing founder teams. ([nuvini.co]
